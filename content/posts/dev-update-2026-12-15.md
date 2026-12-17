@@ -40,8 +40,6 @@ The AUR packages `skywire` and `skywire-bin` went to 1.3.121, 1.3.122 and 1.3.12
 
 skycoin-cx-game-bench has language models write small CX games from short prompts, which are built, tested and played in the browser. **`skycoin-cx-game-bench#1`** adds the runner, the gallery and the reference games. **`skycoin-cx-game-bench#2`** makes the games desk packages and records the first runs. Of 8 prompts the builds and browser tests passed on 8 for claude-haiku-5-5, 7 for claude-sonnet-5-5 and 6 for qwen3.8-27b, and each failure was a reply slower than the 300 seconds the agent waits.
 
-[skycoin-cx-games](https://github.com/skycoin/skycoin-cx-games) holds games written in CX, and its first playable version of a zombie survival game came on this day.
-
 ### CX
 
 **`skycoin-cx#868`** draws cxfx on WebGL2 in the browser, so the OpenGL examples can run in the playground. It adds a WebGL implementation of the go-gl calls and a glfw layer that maps a canvas and its events. sys/gltext and sys/al are not in the browser build. **`skycoin-cx-playground#13`** moves the playground to it, and **`skycoin-cx-playground#15`** adds DEEPLINE, a desktop written in CX and drawn on WebGL2, with a window manager, a console, a file browser and a system monitor. **`skycoin-cx-playground#14`** runs the micro agent tests from the flat Android layout. **`skycoin-cx#869`** and **`skycoin-cx#870`** give each MCP type its own file and fix operands of an index's index. **`skycoin-cx-playground-android#91`** judges one tree with `-mode judge`.

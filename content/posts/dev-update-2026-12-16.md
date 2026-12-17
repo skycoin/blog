@@ -6,7 +6,7 @@ image = "img/skywire-the-next-internet.png"
 image_position = "left bottom"
 +++
 
-The sixteenth of December released five Skywire versions, from [v1.3.124](https://github.com/skycoin/skywire/releases/tag/v1.3.124) to [v1.3.128](https://github.com/skycoin/skywire/releases/tag/v1.3.128). A visor now tries skynet first for most of what it dials, an idle visor wakes far less often, and Android 10 and 11 phones no longer crash at start. The CX zombie survival game went from version two to version seven.
+The sixteenth of December released five Skywire versions, from [v1.3.124](https://github.com/skycoin/skywire/releases/tag/v1.3.124) to [v1.3.128](https://github.com/skycoin/skywire/releases/tag/v1.3.128). A visor now tries skynet first for most of what it dials, an idle visor wakes far less often, and Android 10 and 11 phones no longer crash at start.
 
 ### Skywire: Skynet First
 
@@ -35,12 +35,6 @@ These fixes cut how often an idle visor, mostly a phone, wakes. **`6679`** start
 ### Packaging
 
 The AUR packages `skywire` and `skywire-bin` went to versions 1.3.124 to 1.3.128.
-
-### CX Games
-
-[skycoin-cx-games](https://github.com/skycoin/skycoin-cx-games) holds games written in CX, playable in the browser, and its zombie survival game can be played at [skycoin.github.io/skycoin-cx-games/zombie-survival](https://skycoin.github.io/skycoin-cx-games/zombie-survival/). Six versions came in one day. v2 adds a girl boss, frying pans, a workbench, protests and the outskirts. v3 gives it a night look in a late 1990s low poly style, with ladders, ledges and walkways, and fixes melee swings. v4 adds a clue trail, an army base, a battle bus, a metro and the first generator. v5 adds a zombie farm, a rock battle track and the invasion. v6 gives one draw per model, the coast, an oil rig, a secret base and an ending, and v7 adds the invaders as a revolutionary army and the Lenin hall.
-
-The repository holds an improvement loop task folder and the review of each version.
 
 ### CX Libraries
 
